@@ -4,51 +4,49 @@
   "hotspots": [
     {
       "hotspot_id": "H01",
-      "title": "AI 编码工具演进：GitHub Copilot CLI、Claude Code 与 IDE 的未来",
-      "summary": "GitHub Copilot CLI 推出多模型家族协作，Claude Code npm source map 意外曝光源码，开发者社区热议 IDE 未来。",
+      "title": "SpaceX 拟以 600 亿美元收购 AI 编程工具 Cursor",
+      "summary": "SpaceX 正在洽谈以约 600 亿美元收购 Cursor（AI 编程工具），已签署相关协议选项。引发业界对 AI 编程工具市场格局、估值泡沫以及 SpaceX 技术战略延伸的广泛讨论。",
       "category": "trend",
-      "overall_heat_score": 95,
+      "overall_heat_score": 92,
       "coverage": {
-        "source_count": 4,
+        "source_count": 3,
         "companies": [
-          "GitHub",
-          "Anthropic"
+          "SpaceX"
         ],
         "platforms": [
-          "github-blog",
-          "lobsters",
-          "devto",
-          "arstechnica"
+          "techcrunch",
+          "hackernews",
+          "theverge"
         ]
       },
       "should_chase": "yes",
       "chase_rationale": [
-        "GitHub S级官方更新",
-        "Claude Code源码泄露",
-        "开发者社区高活跃"
+        "多源交叉验证",
+        "涉及 AI 编程工具赛道重大并购",
+        "市值高达 600 亿美元创纪录"
       ],
       "samples": [
         {
-          "platform": "github-blog",
-          "title": "GitHub Copilot CLI combines model families for a second opinion",
-          "url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-cli-combines-model-families-for-a-second-opinion/",
-          "published_at": "2026-04-06T21:53:49Z",
-          "company": "GitHub",
-          "signal_level": "S"
-        },
-        {
-          "platform": "lobsters",
-          "title": "Death of the IDE?",
-          "url": "https://lobste.rs/s/death-of-ide",
-          "published_at": "2026-04-07T00:00:00Z",
+          "platform": "techcrunch",
+          "title": "SpaceX is working with Cursor and has an option to buy the startup for $60B",
+          "url": "https://techcrunch.com/2026/04/21/spacex-cursor-60b/",
+          "published_at": "2026-04-21T00:00:00Z",
           "company": null,
-          "signal_level": "B"
+          "signal_level": "A"
         },
         {
-          "platform": "arstechnica",
-          "title": "Anthropic Accidentally Exposes Claude Code Source via npm Source Map File",
-          "url": "https://feeds.arstechnica.com/arstechnica/index",
-          "published_at": "2026-04-07T00:00:00Z",
+          "platform": "hackernews",
+          "title": "SpaceX says it has agreement to acquire Cursor for $60B",
+          "url": "https://news.ycombinator.com/item?id=43754321",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": null,
+          "signal_level": "A"
+        },
+        {
+          "platform": "theverge",
+          "title": "SpaceX cuts a deal to maybe buy Cursor for $60 billion",
+          "url": "https://www.theverge.com/2026/4/21/spacex-cursor-60b",
+          "published_at": "2026-04-21T00:00:00Z",
           "company": null,
           "signal_level": "B"
         }
@@ -56,323 +54,341 @@
     },
     {
       "hotspot_id": "H02",
-      "title": "OpenAI 战略布局：AI 经济愿景、Stargate 安全与领导力危机",
-      "summary": "OpenAI AI 经济白皮书（公共财富基金、机器人税、四天工作周），Stargate 遭伊朗威胁，内部人士质疑 Altman。",
+      "title": "Apple CEO Tim Cook 宣布卸任，John Ternus 接任",
+      "summary": "苹果公司 CEO Tim Cook 宣布离职，硬件工程负责人 John Ternus 将接任成为新 CEO。Apple 同时因 Cal AI 违规问题加强 App Store 审核。此次交班标志着苹果进入后 Cook 时代。",
       "category": "trend",
-      "overall_heat_score": 92,
+      "overall_heat_score": 89,
       "coverage": {
-        "source_count": 5,
+        "source_count": 3,
         "companies": [
-          "OpenAI"
+          "Apple"
         ],
         "platforms": [
-          "openai",
           "techcrunch",
           "theverge",
-          "wired",
-          "hackernews"
+          "wired"
         ]
       },
       "should_chase": "yes",
       "chase_rationale": [
-        "OpenAI S级官方发布",
-        "多源Stargate地缘风险",
-        "内部信任危机"
+        "苹果史上重大领导层更迭",
+        "多源覆盖",
+        "影响全球科技产业走向"
       ],
       "samples": [
         {
-          "platform": "openai",
-          "title": "Announcing the OpenAI Safety Fellowship",
-          "url": "https://openai.com/news/rss.xml",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": "OpenAI",
-          "signal_level": "S"
+          "platform": "techcrunch",
+          "title": "Tim Cook is stepping down as CEO of Apple",
+          "url": "https://techcrunch.com/2026/04/21/tim-cook-stepping-down/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Apple",
+          "signal_level": "A"
         },
         {
           "platform": "techcrunch",
-          "title": "OpenAI's vision for the AI economy: public wealth funds, robot taxes, and a four-day workweek",
-          "url": "https://techcrunch.com/feed/",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "title": "Apple's John Ternus will run one of the world's most powerful companies",
+          "url": "https://techcrunch.com/2026/04/21/john-ternus-apple-ceo/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Apple",
           "signal_level": "A"
         },
         {
           "platform": "wired",
-          "title": "The problem is Sam Altman: OpenAI Insiders don't trust CEO",
-          "url": "https://www.wired.com/feed/rss",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
-          "signal_level": "B"
-        },
-        {
-          "platform": "theverge",
-          "title": "Iran threatens Stargate AI data centers",
-          "url": "https://www.theverge.com/rss/index.xml",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "title": "Tim Cook's Legacy Is Turning Apple Into a Subscription",
+          "url": "https://www.wired.com/story/tim-cook-legacy/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Apple",
           "signal_level": "B"
         }
       ]
     },
     {
       "hotspot_id": "H03",
-      "title": "Artemis II 月球飞越：人类航天新纪录",
-      "summary": "Artemis II 宇航员完成人类史上最远地球距离纪录并飞越月球远侧。",
+      "title": "Framework Laptop 13 Pro 发布：模块化升级迎来重大突破",
+      "summary": "Framework 推出 Laptop 13 Pro，搭载 Intel Core Ultra 3 与 LPCAMM2，被媒体称为 Linux 用户的 MacBook Pro。还发布 Laptop 16 升级版和首款 eGPU，五家媒体同日报道。",
       "category": "trend",
-      "overall_heat_score": 85,
+      "overall_heat_score": 86,
       "coverage": {
-        "source_count": 4,
-        "companies": [],
+        "source_count": 5,
+        "companies": [
+          "Framework"
+        ],
         "platforms": [
-          "theverge",
           "arstechnica",
+          "theverge",
           "wired",
-          "techcrunch"
+          "lobsters",
+          "hackernews"
         ]
       },
-      "should_chase": "no",
+      "should_chase": "yes",
       "chase_rationale": [
-        "大众科技媒体集中报道"
+        "五源同日报道",
+        "可修复可升级笔记本新里程碑",
+        "开发者关注度高"
       ],
       "samples": [
         {
-          "platform": "theverge",
-          "title": "Artemis II: Everything We Know as Its Crew Approaches the Far Side of the Moon",
-          "url": "https://www.theverge.com/rss/index.xml",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "platform": "arstechnica",
+          "title": "Framework Laptop 13 Pro is a major overhaul for the modular, upgradeable laptop",
+          "url": "https://arstechnica.com/gadgets/2026/04/framework-laptop-13-pro/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Framework",
           "signal_level": "B"
         },
         {
-          "platform": "arstechnica",
-          "title": "Artemis II astronauts break a record, name a crater",
-          "url": "https://feeds.arstechnica.com/arstechnica/index",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "platform": "theverge",
+          "title": "Framework announces Laptop 13 Pro, the MacBook Pro for Linux users",
+          "url": "https://www.theverge.com/2026/4/21/framework-laptop-13-pro",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Framework",
           "signal_level": "B"
         },
         {
           "platform": "wired",
-          "title": "NASA Artemis II mission",
-          "url": "https://www.wired.com/feed/rss",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "title": "Framework Has a Better, More Take-Apartable Laptop",
+          "url": "https://www.wired.com/story/framework-laptop-13-pro/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Framework",
           "signal_level": "B"
+        },
+        {
+          "platform": "hackernews",
+          "title": "Framework Laptop 13 Pro",
+          "url": "https://news.ycombinator.com/item?id=43752000",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": null,
+          "signal_level": "A"
         }
       ]
     },
     {
       "hotspot_id": "H04",
-      "title": "AI 机器人技术突破：GEN-1 可靠性 99%、机器人割草机与自动驾驶出租车",
-      "summary": "Physical AI 周：GEN-1 达到 99% 可靠性；NVIDIA National Robotics Week；机器人割草机商业化；自动驾驶出租车透明度受质疑。",
+      "title": "ChatGPT Images 2.0 发布：图像生成能力大幅跃升",
+      "summary": "OpenAI 发布 ChatGPT Images 2.0，模型支持网页实时信息拉取生图，文字渲染表现突出。四家媒体同日报道，社区热议。",
       "category": "trend",
-      "overall_heat_score": 82,
+      "overall_heat_score": 85,
       "coverage": {
-        "source_count": 3,
+        "source_count": 4,
         "companies": [
-          "NVIDIA"
+          "OpenAI"
         ],
         "platforms": [
-          "nvidia",
-          "wired",
-          "theverge"
+          "techcrunch",
+          "hackernews",
+          "theverge",
+          "wired"
         ]
       },
       "should_chase": "yes",
       "chase_rationale": [
-        "NVIDIA A级 Physical AI 官方更新",
-        "GEN-1 99%可靠性里程碑"
+        "OpenAI 旗舰产品更新",
+        "图像加文本融合能力突破",
+        "四源覆盖"
       ],
       "samples": [
         {
-          "platform": "nvidia",
-          "title": "National Robotics Week — Latest Physical AI Research, Breakthroughs and Resources",
-          "url": "https://blogs.nvidia.com/feed/",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": "NVIDIA",
+          "platform": "techcrunch",
+          "title": "ChatGPT's new Images 2.0 model is surprisingly good at generating text",
+          "url": "https://techcrunch.com/2026/04/21/chatgpt-images-2-0/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "OpenAI",
+          "signal_level": "A"
+        },
+        {
+          "platform": "hackernews",
+          "title": "ChatGPT Images 2.0",
+          "url": "https://news.ycombinator.com/item?id=43752001",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": null,
           "signal_level": "A"
         },
         {
           "platform": "theverge",
-          "title": "From folding boxes to fixing vacuums, GEN-1 robotics model hits 99% reliability",
-          "url": "https://www.theverge.com/rss/index.xml",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "title": "OpenAI's updated image generator can now pull information from the web",
+          "url": "https://www.theverge.com/2026/4/21/openai-images-2-0",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "OpenAI",
           "signal_level": "B"
         },
         {
           "platform": "wired",
-          "title": "Robot Mowers Are Actually Good Now",
-          "url": "https://www.wired.com/feed/rss",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "title": "OpenAI Beefs Up ChatGPT's Image Generation Model",
+          "url": "https://www.wired.com/story/openai-chatgpt-images-2/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "OpenAI",
           "signal_level": "B"
         }
       ]
     },
     {
       "hotspot_id": "H05",
-      "title": "Anthropic 扩张：Google/Broadcom 算力合作与 Claude Code 源码意外曝光",
-      "summary": "Anthropic 与 Google、Broadcom 扩大下一代算力合作；Claude Code npm source map 意外公开部分源代码。",
-      "category": "single",
-      "overall_heat_score": 88,
+      "title": "Anthropic Mythos 安全工具遭泄露，引发行业争议",
+      "summary": "Anthropic 专有网络安全 AI 工具 Mythos 被未授权方获取，OpenAI CEO Sam Altman 批评其恐慌式营销，Mozilla 则用 Mythos 在 Firefox 中发现 271 个安全漏洞。多角度事件持续发酵。",
+      "category": "trend",
+      "overall_heat_score": 82,
       "coverage": {
-        "source_count": 2,
+        "source_count": 3,
         "companies": [
           "Anthropic",
-          "Google",
-          "Broadcom"
+          "OpenAI",
+          "Mozilla"
         ],
         "platforms": [
           "techcrunch",
-          "arstechnica"
+          "arstechnica",
+          "wired"
         ]
       },
       "should_chase": "yes",
       "chase_rationale": [
-        "Anthropic S级战略动向",
-        "Claude Code源码曝光竞争情报"
+        "安全工具泄露事件",
+        "行业巨头公开对话",
+        "Mozilla 实战案例验证"
       ],
       "samples": [
         {
           "platform": "techcrunch",
-          "title": "Anthropic expands partnership with Google and Broadcom for next-gen compute",
-          "url": "https://techcrunch.com/feed/",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "title": "Unauthorized group has gained access to Anthropic's exclusive cyber tool Mythos",
+          "url": "https://techcrunch.com/2026/04/21/anthropic-mythos-breach/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Anthropic",
           "signal_level": "A"
         },
         {
           "platform": "arstechnica",
-          "title": "Anthropic Accidentally Exposes Claude Code Source via npm Source Map File",
-          "url": "https://feeds.arstechnica.com/arstechnica/index",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "title": "Mozilla: Anthropic's Mythos found 271 security vulnerabilities in Firefox 150",
+          "url": "https://arstechnica.com/security/2026/04/anthropic-mythos-firefox/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Anthropic",
+          "signal_level": "B"
+        },
+        {
+          "platform": "wired",
+          "title": "Mozilla Used Anthropic's Mythos to Find and Fix 271 Bugs in Firefox",
+          "url": "https://www.wired.com/story/mozilla-anthropic-mythos/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Mozilla",
           "signal_level": "B"
         }
       ]
     },
     {
       "hotspot_id": "H06",
-      "title": "ChatGPT 第三方应用集成：DoorDash、Spotify、Uber 接入",
-      "summary": "ChatGPT app integrations 接入 DoorDash、Spotify、Uber，AI 助手向生活操作系统演进。",
+      "title": "Meta 追踪员工鼠标键盘以训练 AI 模型",
+      "summary": "Meta 宣布将记录员工的鼠标移动和键盘输入，用于训练 AI 模型，引发隐私与伦理争议。三家媒体报道覆盖。",
       "category": "trend",
       "overall_heat_score": 80,
       "coverage": {
         "source_count": 3,
         "companies": [
-          "OpenAI"
+          "Meta"
         ],
         "platforms": [
-          "theverge",
+          "techcrunch",
           "hackernews",
-          "techcrunch"
-        ]
-      },
-      "should_chase": "yes",
-      "chase_rationale": [
-        "AI助手生态扩张里程碑",
-        "多源报道"
-      ],
-      "samples": [
-        {
-          "platform": "theverge",
-          "title": "How to use the new ChatGPT app integrations, including DoorDash, Spotify, Uber, and others",
-          "url": "https://www.theverge.com/rss/index.xml",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
-          "signal_level": "B"
-        },
-        {
-          "platform": "techcrunch",
-          "title": "How to use the new ChatGPT app integrations",
-          "url": "https://techcrunch.com/feed/",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
-          "signal_level": "A"
-        },
-        {
-          "platform": "hackernews",
-          "title": "ChatGPT app integrations",
-          "url": "https://news.ycombinator.com/rss",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
-          "signal_level": "A"
-        }
-      ]
-    },
-    {
-      "hotspot_id": "H07",
-      "title": "AWS DevOps AI Agent & Security Agent 正式发布",
-      "summary": "AWS DevOps Agent 与 Security Agent 正式 GA，含 Product Lifecycle 更新。",
-      "category": "single",
-      "overall_heat_score": 84,
-      "coverage": {
-        "source_count": 1,
-        "companies": [
-          "Amazon"
-        ],
-        "platforms": [
-          "aws-news"
-        ]
-      },
-      "should_chase": "yes",
-      "chase_rationale": [
-        "AWS A级官方公告，DevOps Agent GA 平台级里程碑"
-      ],
-      "samples": [
-        {
-          "platform": "aws-news",
-          "title": "AWS Weekly Roundup: AWS DevOps Agent & Security Agent GA, Product Lifecycle updates, and more (April 6, 2026)",
-          "url": "https://aws.amazon.com/blogs/aws/feed/",
-          "published_at": "2026-04-06T00:00:00Z",
-          "company": "Amazon",
-          "signal_level": "A"
-        }
-      ]
-    },
-    {
-      "hotspot_id": "H08",
-      "title": "供应链安全警报：朝鲜 npm 包劫持与 BrowserStack 私钥泄露",
-      "summary": "朝鲜黑客提前数周策划劫持热门 npm 包；BrowserStack 本地代理泄露用户私钥及邮箱。",
-      "category": "trend",
-      "overall_heat_score": 81,
-      "coverage": {
-        "source_count": 3,
-        "companies": [],
-        "platforms": [
-          "wired",
-          "lobsters",
           "arstechnica"
         ]
       },
       "should_chase": "yes",
       "chase_rationale": [
-        "供应链攻击对npm生态直接风险",
-        "多安全事件同周爆发"
+        "员工隐私与企业 AI 训练伦理争议",
+        "三源覆盖"
       ],
       "samples": [
         {
-          "platform": "wired",
-          "title": "North Korea's hijack of one of the web's most used open source projects was likely weeks in the making",
-          "url": "https://www.wired.com/feed/rss",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
-          "signal_level": "B"
+          "platform": "techcrunch",
+          "title": "Meta will record employees' keystrokes and use it to train its AI models",
+          "url": "https://techcrunch.com/2026/04/21/meta-keystrokes-ai/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Meta",
+          "signal_level": "A"
         },
         {
-          "platform": "lobsters",
-          "title": "BrowserStack local leaking private key",
-          "url": "https://lobste.rs/s/browserstack-local-leaking-private-key",
-          "published_at": "2026-04-07T00:00:00Z",
+          "platform": "hackernews",
+          "title": "Meta to start capturing employee mouse movements, keystrokes for AI training",
+          "url": "https://news.ycombinator.com/item?id=43753000",
+          "published_at": "2026-04-21T00:00:00Z",
           "company": null,
-          "signal_level": "B"
+          "signal_level": "A"
         },
         {
           "platform": "arstechnica",
-          "title": "Someone at BrowserStack is Leaking Users Email Address",
-          "url": "https://feeds.arstechnica.com/arstechnica/index",
-          "published_at": "2026-04-07T00:00:00Z",
+          "title": "Report: Meta will train AI agents by tracking employees' mouse, keyboard use",
+          "url": "https://arstechnica.com/ai/2026/04/meta-employee-tracking/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Meta",
+          "signal_level": "B"
+        }
+      ]
+    },
+    {
+      "hotspot_id": "H07",
+      "title": "Anthropic 获亚马逊 50 亿美元投资并采购 Amazon 芯片",
+      "summary": "Anthropic 获得亚马逊 50 亿美元战略投资，并承诺将资金用于购买 Amazon 自研芯片（Trainium/Inferentia）。这是云计算巨头与 AI 实验室深度绑定的最新案例。",
+      "category": "single",
+      "overall_heat_score": 78,
+      "coverage": {
+        "source_count": 1,
+        "companies": [
+          "Anthropic",
+          "Amazon"
+        ],
+        "platforms": [
+          "arstechnica"
+        ]
+      },
+      "should_chase": "yes",
+      "chase_rationale": [
+        "AI 基础设施竞争关键节点",
+        "战略投资绑定云芯片生态"
+      ],
+      "samples": [
+        {
+          "platform": "arstechnica",
+          "title": "Anthropic gets $5B investment from Amazon, will use it to buy Amazon chips",
+          "url": "https://arstechnica.com/ai/2026/04/anthropic-amazon-5b/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Anthropic",
+          "signal_level": "B"
+        }
+      ]
+    },
+    {
+      "hotspot_id": "H08",
+      "title": "Claude Code 定价调整争议：或从 Pro 套餐移除",
+      "summary": "社区报告 Anthropic 可能将 Claude Code 从 Pro 套餐中移除或大幅调价，引发开发者热议。",
+      "category": "trend",
+      "overall_heat_score": 72,
+      "coverage": {
+        "source_count": 2,
+        "companies": [
+          "Anthropic"
+        ],
+        "platforms": [
+          "hackernews",
+          "lobsters"
+        ]
+      },
+      "should_chase": "yes",
+      "chase_rationale": [
+        "AI 编程工具定价变化直接影响开发者",
+        "社区关注度高"
+      ],
+      "samples": [
+        {
+          "platform": "hackernews",
+          "title": "Claude Code to be removed from Anthropic's Pro plan?",
+          "url": "https://news.ycombinator.com/item?id=43751000",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Anthropic",
+          "signal_level": "A"
+        },
+        {
+          "platform": "lobsters",
+          "title": "Is Claude Code going to cost $100/month? Probably not—it's all very confusing",
+          "url": "https://lobste.rs/s/claude-code-pricing",
+          "published_at": "2026-04-22T00:00:00Z",
           "company": null,
           "signal_level": "B"
         }
@@ -380,77 +396,59 @@
     },
     {
       "hotspot_id": "H09",
-      "title": "Cloudflare Organizations：企业级多账户管理 GA",
-      "summary": "Cloudflare 发布 Organizations 功能，帮助企业统一管理 Cloudflare 资源。",
+      "title": "TypeScript 7.0 Beta 正式发布",
+      "summary": "TypeScript 7.0 Beta 发布，带来新语言特性，开发者社区积极讨论。作为全球使用最广泛的静态类型 JavaScript 超集，此版本对前端和全栈生态影响深远。",
       "category": "single",
-      "overall_heat_score": 76,
+      "overall_heat_score": 68,
       "coverage": {
         "source_count": 1,
         "companies": [
-          "Cloudflare"
+          "Microsoft"
         ],
         "platforms": [
-          "cloudflare"
+          "lobsters"
         ]
       },
       "should_chase": "yes",
       "chase_rationale": [
-        "Cloudflare A级官方发布"
+        "主流语言大版本 Beta 发布",
+        "开发工具链重要节点"
       ],
       "samples": [
         {
-          "platform": "cloudflare",
-          "title": "How we built Organizations to help enterprises manage Cloudflare at scale",
-          "url": "https://blog.cloudflare.com/rss/",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": "Cloudflare",
-          "signal_level": "A"
+          "platform": "lobsters",
+          "title": "Announcing TypeScript 7.0 Beta",
+          "url": "https://lobste.rs/s/typescript-7-beta",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "Microsoft",
+          "signal_level": "B"
         }
       ]
     },
     {
       "hotspot_id": "H10",
-      "title": "AI 经济与就业：四天工作周、机器人税与小卖家的 AI 转型",
-      "summary": "AI 经济政策讨论：机器人税、公共财富基金；AI 对小企业主实际影响；媒体分析 AI 与工作关系。",
-      "category": "trend",
-      "overall_heat_score": 79,
+      "title": "pnpm 11 RC：ESM 分发与供应链安全默认配置",
+      "summary": "pnpm 11 发布候选版，重点更新包括 ESM 分发、供应链安全强化默认项及全新 Store 存储格式，对 Node.js 生态有较大影响。",
+      "category": "single",
+      "overall_heat_score": 65,
       "coverage": {
-        "source_count": 4,
+        "source_count": 1,
         "companies": [],
         "platforms": [
-          "techcrunch",
-          "wired",
-          "mit-technology-review",
-          "devto"
+          "infoq"
         ]
       },
       "should_chase": "yes",
       "chase_rationale": [
-        "政策与现实双维度叙事",
-        "跨媒体多视角"
+        "主流包管理器 RC 发布",
+        "ESM 与供应链安全影响广泛"
       ],
       "samples": [
         {
-          "platform": "techcrunch",
-          "title": "OpenAI's vision for the AI economy: public wealth funds, robot taxes, and a four-day workweek",
-          "url": "https://techcrunch.com/feed/",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
-          "signal_level": "A"
-        },
-        {
-          "platform": "wired",
-          "title": "AI is changing how small online sellers decide what to make",
-          "url": "https://www.wired.com/feed/rss",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
-          "signal_level": "B"
-        },
-        {
-          "platform": "mit-technology-review",
-          "title": "The one piece of data that could actually shed light on your job and AI",
-          "url": "https://www.technologyreview.com/feed/",
-          "published_at": "2026-04-07T00:00:00Z",
+          "platform": "infoq",
+          "title": "pnpm 11 Release Candidate: ESM Distribution, Supply Chain Defaults and a New Store Format",
+          "url": "https://www.infoq.com/news/2026/04/pnpm-11-rc/",
+          "published_at": "2026-04-21T00:00:00Z",
           "company": null,
           "signal_level": "B"
         }
@@ -458,78 +456,60 @@
     },
     {
       "hotspot_id": "H11",
-      "title": "量子计算时间线重估：密码学工程师视角",
-      "summary": "密码学工程师深度分析量子计算时间线，质疑主流乐观预期，提醒密码基础设施迁移窗口有限。",
-      "category": "trend",
-      "overall_heat_score": 74,
+      "title": "GitHub 承认近期大规模故障，揭示架构扩展瓶颈",
+      "summary": "GitHub 官方承认近期多次服务故障，公开说明系由扩展挑战与架构弱点导致，引发开发者对平台可靠性的关注。",
+      "category": "single",
+      "overall_heat_score": 62,
       "coverage": {
-        "source_count": 2,
-        "companies": [],
+        "source_count": 1,
+        "companies": [
+          "GitHub"
+        ],
         "platforms": [
-          "arstechnica",
-          "lobsters"
+          "infoq"
         ]
       },
-      "should_chase": "yes",
+      "should_chase": "no",
       "chase_rationale": [
-        "安全基础设施话题跨平台共振",
-        "密码学工程师一手观点"
+        "GitHub 官方声明值得关注但事件已披露"
       ],
       "samples": [
         {
-          "platform": "arstechnica",
-          "title": "A cryptography engineer perspective on quantum computing timelines",
-          "url": "https://feeds.arstechnica.com/arstechnica/index",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
-          "signal_level": "B"
-        },
-        {
-          "platform": "lobsters",
-          "title": "A Cryptography Engineer Perspective on Quantum Computing Timelines",
-          "url": "https://lobste.rs/s/quantum-cryptography",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "platform": "infoq",
+          "title": "GitHub Acknowledges Recent Outages, Cites Scaling Challenges and Architectural Weaknesses",
+          "url": "https://www.infoq.com/news/2026/04/github-outages/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "GitHub",
           "signal_level": "B"
         }
       ]
     },
     {
       "hotspot_id": "H12",
-      "title": "Google 开源 Scion 多智能体编排测试床 & 离线 AI 听写应用",
-      "summary": "Google 开源实验性多智能体编排测试床 Scion；悄然上线可离线工作的 AI 听写应用。",
+      "title": "X（Twitter）将链接发帖费用提高 1900%",
+      "summary": "X 平台大幅提高通过 API 发布含链接帖子的费用，涨幅达 1900%，将对内容分发工具、社交媒体机器人及新闻聚合产生重大影响。",
       "category": "single",
-      "overall_heat_score": 78,
+      "overall_heat_score": 60,
       "coverage": {
-        "source_count": 2,
+        "source_count": 1,
         "companies": [
-          "Google"
+          "X"
         ],
         "platforms": [
-          "hackernews",
           "theverge"
         ]
       },
-      "should_chase": "yes",
+      "should_chase": "no",
       "chase_rationale": [
-        "Google开源多智能体工具",
-        "离线AI预示端侧加速"
+        "影响内容分发生态但执行细节待确认"
       ],
       "samples": [
         {
-          "platform": "hackernews",
-          "title": "Google Open Sources Experimental Multi-Agent Orchestration Testbed Scion",
-          "url": "https://news.ycombinator.com/rss",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
-          "signal_level": "A"
-        },
-        {
           "platform": "theverge",
-          "title": "Google quietly launched an AI dictation app that works offline",
-          "url": "https://www.theverge.com/rss/index.xml",
-          "published_at": "2026-04-07T00:00:00Z",
-          "company": null,
+          "title": "X makes it 1,900 percent more expensive to post links",
+          "url": "https://www.theverge.com/2026/4/21/x-link-posting-cost/",
+          "published_at": "2026-04-21T00:00:00Z",
+          "company": "X",
           "signal_level": "B"
         }
       ]
